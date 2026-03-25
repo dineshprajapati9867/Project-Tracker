@@ -2,6 +2,8 @@
 
 A responsive task management app with Kanban and List views, built using React, TypeScript, and Tailwind CSS.
 
+## Live : https://project-tracker-zeta-taupe.vercel.app/?
+
 ##  Features
 - Kanban board with drag-and-drop
 - List view with sorting and virtual scrolling
